@@ -13,8 +13,8 @@
     --bg-surface:    #ffffff;
     --bg-subtle:     #f2eee6;
     --text:          #26231f;
-    --text-muted:    #6d675f;
-    --text-faint:    #8f887f;
+    --text-muted:    #5c574f;
+    --text-faint:    #716b62;
     --rule:          #e4ded2;
     --accent:        #2e6288;
     --accent-hover:  #1d4462;
@@ -63,8 +63,8 @@
     --bg-surface:   #1e1d1a;
     --bg-subtle:    #24231f;
     --text:         #e6e0d6;
-    --text-muted:   #a29a8e;
-    --text-faint:   #837c72;
+    --text-muted:   #b2aa9e;
+    --text-faint:   #948c81;
     --rule:         #33302b;
     --accent:       #8ab6da;
     --accent-hover: #aacdea;
@@ -91,8 +91,8 @@
         --bg-surface:   #1e1d1a;
         --bg-subtle:    #24231f;
         --text:         #e6e0d6;
-        --text-muted:   #a29a8e;
-        --text-faint:   #837c72;
+        --text-muted:   #b2aa9e;
+        --text-faint:   #948c81;
         --rule:         #33302b;
         --accent:       #8ab6da;
         --accent-hover: #aacdea;
@@ -316,6 +316,42 @@ body {
     text-wrap: balance;
 }
 
+/* Easter egg: a page can set `titleReply` in its metadata and the reply
+   fades in beside the title on hover, or on tap/focus (the title gets
+   tabindex="0" so touch devices can reveal it too). */
+.page-title[data-reply] {
+    cursor: default;
+    outline: none;
+}
+
+.page-title[data-reply]:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+    border-radius: 2px;
+}
+
+.page-title[data-reply]::after {
+    content: attr(data-reply);
+    display: inline-block;
+    margin-left: 0.6em;
+    font-size: 0.5em;
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: 0;
+    vertical-align: middle;
+    color: var(--text-faint);
+    opacity: 0;
+    transform: translateX(-0.4em);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+    pointer-events: none;
+}
+
+.page-title[data-reply]:hover::after,
+.page-title[data-reply]:focus::after {
+    opacity: 1;
+    transform: none;
+}
+
 /* `.content` prefix: this rule sits above the `.content p` reset in the
    file, so it needs the extra specificity to keep its bottom margin. */
 .content p.post-meta {
@@ -342,7 +378,7 @@ body {
     margin-top: 1.4em;
 }
 
-.content p {
+.content article p {
     hyphens: auto;
 }
 
@@ -782,6 +818,7 @@ ul.post-list a {
     text-transform: uppercase;
     color: var(--text-faint);
     white-space: nowrap;
+    font-variant-numeric: tabular-nums;
 }
 
 @media (max-width: 34em) {
@@ -798,7 +835,7 @@ p.lead {
     margin-bottom: 2.5rem;
 }
 
-.content > h2.section-heading {
+.content h2.section-heading {
     font-size: 0.8125rem;
     font-family: var(--font-ui);
     font-weight: 600;
@@ -1010,6 +1047,98 @@ p.more-link {
     margin: 0;
 }
 
+/* --- Homepage ------------------------------------------------------------ */
+
+/* The homepage (body.is-home, set via `bodyClass` metadata) is wider than
+   the reading measure so the project cards have room; running text on it
+   stays at the measure. The class is on <body> so header, main and footer
+   edges line up. */
+.is-home {
+    --measure-wide: 56rem;
+}
+
+.is-home .wrap {
+    max-width: calc(var(--measure-wide) + 2 * var(--gutter));
+}
+
+.is-home p.lead,
+.is-home .section-head,
+.is-home ul.post-list {
+    max-width: var(--measure);
+}
+
+.is-home p.lead {
+    font-size: 1.1em;
+    line-height: 1.6;
+    color: var(--text);
+}
+
+.project-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+/* `.content a.project-card` outranks the generic `.content a` link style. */
+.content .project-card {
+    display: block;
+    padding: 1rem 1.15rem 1.1rem;
+    color: var(--text);
+    text-decoration: none;
+    background: var(--bg-surface);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    transition: border-color 0.15s ease;
+}
+
+.content a.project-card:hover,
+.content a.project-card:focus-visible {
+    color: var(--text);
+    border-color: var(--accent);
+}
+
+.content a.project-card:hover .project-name,
+.content a.project-card:focus-visible .project-name {
+    color: var(--accent);
+}
+
+.project-card .project-name {
+    transition: color 0.15s ease;
+}
+
+.project-card .project-desc {
+    margin-top: 0.35em;
+    line-height: 1.55;
+}
+
+@media (max-width: 40em) {
+    .project-cards { grid-template-columns: 1fr; }
+}
+
+.content .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 3.5em;
+    margin-bottom: 0.5em;
+}
+
+.content .section-head h2.section-heading {
+    margin: 0;
+}
+
+.content a.section-more {
+    font-family: var(--font-ui);
+    font-size: 0.875rem;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.content a.section-more:hover {
+    text-decoration: underline;
+}
+
 /* --- Selected projects ---------------------------------------------------- */
 
 .projects {
@@ -1196,7 +1325,8 @@ p.more-link {
         font-size: 11pt;
     }
 
-    .wrap { max-width: none; }
+    .wrap,
+    .is-home .wrap { max-width: none; }
 
     .content a {
         color: #000;

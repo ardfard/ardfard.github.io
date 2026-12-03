@@ -1,0 +1,1129 @@
+{
+  "version": "2.25",
+  "children": [
+    {
+      "type": "frame",
+      "id": "vU8fr",
+      "x": 0,
+      "y": 0,
+      "name": "Home",
+      "clip": true,
+      "width": 1280,
+      "fill": "$bg",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "N3YrN",
+          "name": "Nav",
+          "width": "fill_container",
+          "stroke": "$line",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "padding": [
+            28,
+            96
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "g37VX",
+              "name": "Brand",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "YmHow",
+                  "name": "Logo",
+                  "fill": "$ink",
+                  "content": "ngublag",
+                  "fontFamily": "Instrument Serif",
+                  "fontSize": 28,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "pVfU6",
+                  "name": "Pron",
+                  "fill": "$muted",
+                  "content": "/ŋu·blag/",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "H68w9p",
+              "name": "Links",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "D0xTru",
+                  "name": "Writing",
+                  "fill": "$muted",
+                  "content": "Writing",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "Ugjor",
+                  "name": "Projects",
+                  "fill": "$muted",
+                  "content": "Projects",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "nTCIf",
+                  "name": "Courses",
+                  "fill": "$muted",
+                  "content": "Courses",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "Y9KdJB",
+                  "name": "About",
+                  "fill": "$muted",
+                  "content": "About",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "BfblI",
+                  "name": "RSS",
+                  "fill": "$muted",
+                  "content": "RSS",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "PTgJc",
+          "name": "Intro",
+          "width": "fill_container",
+          "gap": 80,
+          "padding": [
+            96,
+            96,
+            80,
+            96
+          ],
+          "alignItems": "end",
+          "children": [
+            {
+              "type": "frame",
+              "id": "W3WnK",
+              "name": "Intro Text",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 28,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "e5nJWE",
+                  "name": "Eyebrow",
+                  "fill": "$accent",
+                  "content": "HI, I'M ARDIN",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 12,
+                  "fontWeight": "normal",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "p7U30",
+                  "name": "Headline",
+                  "fill": "$ink",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "I build payment rails for Indonesia, and small tools for learning things.",
+                  "lineHeight": 1.05,
+                  "fontFamily": "Instrument Serif",
+                  "fontSize": 68,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "WhZlB",
+                  "name": "Bio",
+                  "fill": "$muted",
+                  "textGrowth": "fixed-width",
+                  "width": 620,
+                  "content": "Principal engineer at Doitpay. This is where I write about distributed systems, money movement, and whatever language I'm currently failing to learn.",
+                  "lineHeight": 1.6,
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Bbyfa",
+              "name": "Now",
+              "width": 300,
+              "stroke": "$accent",
+              "strokeWidth": {
+                "left": 2
+              },
+              "layout": "vertical",
+              "gap": 14,
+              "padding": [
+                0,
+                0,
+                0,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "uyfAv",
+                  "name": "Now Label",
+                  "fill": "$muted",
+                  "content": "NOW",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "text",
+                  "id": "r71raZ",
+                  "name": "Now Item",
+                  "fill": "$ink",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Scaling QRIS settlement at Doitpay",
+                  "lineHeight": 1.5,
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "jfQ9E",
+                  "name": "Now Item",
+                  "fill": "$ink",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Studying N3 kanji with Kanjinomic",
+                  "lineHeight": 1.5,
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "F4gUmp",
+                  "name": "Now Item",
+                  "fill": "$ink",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Writing a course on stream processing",
+                  "lineHeight": 1.5,
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "MACcQ",
+          "name": "Projects",
+          "width": "fill_container",
+          "fill": "#F4F4F2",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            72,
+            96
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "fGc1R",
+              "name": "Projects Head",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "U2Mcc",
+                  "name": "Title",
+                  "fill": "$ink",
+                  "content": "Side projects",
+                  "fontFamily": "Instrument Serif",
+                  "fontSize": 44,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "f9oprR",
+                  "name": "Sub",
+                  "fill": "$muted",
+                  "content": "Things I made for myself, then shipped →",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "L23GW",
+              "name": "Row 1",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "mKtAW",
+                  "name": "Kanjinomic",
+                  "width": "fill_container",
+                  "fill": "$bg",
+                  "cornerRadius": 4,
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 18,
+                  "padding": 28,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "a1kECN",
+                      "name": "Top",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "CMOeS",
+                          "name": "Glyph",
+                          "fill": "$accent",
+                          "content": "漢",
+                          "fontFamily": "Noto Serif JP",
+                          "fontSize": 40,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "S5NFIu",
+                          "name": "Tag",
+                          "fill": "$muted",
+                          "content": "Web · Japanese",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "RDQNn",
+                      "name": "Name",
+                      "fill": "$ink",
+                      "content": "Kanjinomic",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "TSgFa",
+                      "name": "Desc",
+                      "fill": "$muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Spaced-repetition kanji with radicals as building blocks.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "gziLk",
+                  "name": "Suugaku",
+                  "width": "fill_container",
+                  "fill": "$bg",
+                  "cornerRadius": 4,
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 18,
+                  "padding": 28,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "t1XIuL",
+                      "name": "Top",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "osioZ",
+                          "name": "Glyph",
+                          "fill": "$accent",
+                          "content": "∑",
+                          "fontFamily": "Noto Serif JP",
+                          "fontSize": 40,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ODrXq",
+                          "name": "Tag",
+                          "fill": "$muted",
+                          "content": "Web · Math",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "EO8Qj",
+                      "name": "Name",
+                      "fill": "$ink",
+                      "content": "Suugaku",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "bBY0e",
+                      "name": "Desc",
+                      "fill": "$muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Math practice in Japanese, for when one subject isn't hard enough.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NUEVY",
+                  "name": "ngoding",
+                  "width": "fill_container",
+                  "fill": "$bg",
+                  "cornerRadius": 4,
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 18,
+                  "padding": 28,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "JBUaI",
+                      "name": "Top",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "OJNDd",
+                          "name": "Glyph",
+                          "fill": "$accent",
+                          "content": "</>",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 28,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "HP0SA",
+                          "name": "Tag",
+                          "fill": "$muted",
+                          "content": "Courses · ID",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "dD5Y5",
+                      "name": "Name",
+                      "fill": "$ink",
+                      "content": "ngoding",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "sBxLV",
+                      "name": "Desc",
+                      "fill": "$muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Programming lessons in Bahasa Indonesia, from zero.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "KmK2O",
+              "name": "Row 2",
+              "width": "fill_container",
+              "gap": 20,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Vovm0",
+                  "name": "文",
+                  "width": "fill_container",
+                  "fill": "$bg",
+                  "cornerRadius": 4,
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 18,
+                  "padding": 28,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ZlUkb",
+                      "name": "Top",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "FKO7Q",
+                          "name": "Glyph",
+                          "fill": "$accent",
+                          "content": "文",
+                          "fontFamily": "Noto Serif JP",
+                          "fontSize": 40,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "k5ond",
+                          "name": "Tag",
+                          "fill": "$muted",
+                          "content": "Extension",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "vTit5",
+                      "name": "Name",
+                      "fill": "$ink",
+                      "content": "文",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "v6pcSI",
+                      "name": "Desc",
+                      "fill": "$muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "A reading companion that glosses Japanese text inline.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "UWRka",
+                  "name": "Chitan",
+                  "width": "fill_container",
+                  "fill": "$bg",
+                  "cornerRadius": 4,
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 18,
+                  "padding": 28,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "GLba8",
+                      "name": "Top",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "L6gG4",
+                          "name": "Glyph",
+                          "fill": "$accent",
+                          "content": "◐",
+                          "fontFamily": "Noto Serif JP",
+                          "fontSize": 40,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "hvNyW",
+                          "name": "Tag",
+                          "fill": "$muted",
+                          "content": "macOS",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "uuHxT",
+                      "name": "Name",
+                      "fill": "$ink",
+                      "content": "Chitan",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "mZl5r",
+                      "name": "Desc",
+                      "fill": "$muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Tiny habit and focus tracker that lives in your menu bar.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "U0u8H",
+                  "name": "Tulis",
+                  "width": "fill_container",
+                  "fill": "$bg",
+                  "cornerRadius": 4,
+                  "stroke": "$line",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "gap": 18,
+                  "padding": 28,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "qiBGz",
+                      "name": "Top",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "b5Tdsr",
+                          "name": "Glyph",
+                          "fill": "$accent",
+                          "content": "✎",
+                          "fontFamily": "Noto Serif JP",
+                          "fontSize": 40,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "cdykd",
+                          "name": "Tag",
+                          "fill": "$muted",
+                          "content": "Writing",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "e3zpc",
+                      "name": "Name",
+                      "fill": "$ink",
+                      "content": "Tulis",
+                      "fontFamily": "Inter",
+                      "fontSize": 20,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Nw7CF",
+                      "name": "Desc",
+                      "fill": "$muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Distraction-free markdown editor that publishes to this blog.",
+                      "lineHeight": 1.55,
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "nsZhE",
+          "name": "Recent Posts",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 8,
+          "padding": [
+            80,
+            96,
+            40,
+            96
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "F1qiTi",
+              "name": "Posts Head",
+              "width": "fill_container",
+              "padding": [
+                0,
+                0,
+                24,
+                0
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "end",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "F5t74",
+                  "name": "Title",
+                  "fill": "$ink",
+                  "content": "Recent writing",
+                  "fontFamily": "Instrument Serif",
+                  "fontSize": 44,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "BcuJb",
+                  "name": "All",
+                  "fill": "$accent",
+                  "content": "All posts →",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "z4Ag2",
+              "name": "Post",
+              "width": "fill_container",
+              "stroke": "$line",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 48,
+              "padding": [
+                28,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "dprU1",
+                  "name": "Date",
+                  "fill": "$muted",
+                  "textGrowth": "fixed-width",
+                  "width": 120,
+                  "content": "Nov 2026",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "F6xCHp",
+                  "name": "Body",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "VpyIN",
+                      "name": "Title",
+                      "fill": "$ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Stream processing, from the payment ledger up",
+                      "fontFamily": "Inter",
+                      "fontSize": 22,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "KTxz0",
+                      "name": "Excerpt",
+                      "fill": "$muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Why we moved settlement reconciliation to a streaming pipeline, and what broke.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "LO4xX",
+                  "name": "Tag",
+                  "fill": "$muted",
+                  "content": "#systems",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "HpzbM",
+              "name": "Post",
+              "width": "fill_container",
+              "stroke": "$line",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 48,
+              "padding": [
+                28,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "wpyAE",
+                  "name": "Date",
+                  "fill": "$muted",
+                  "textGrowth": "fixed-width",
+                  "width": 120,
+                  "content": "Oct 2026",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "j8F7r3",
+                  "name": "Body",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "R8woP",
+                      "name": "Title",
+                      "fill": "$ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Idempotency keys are a contract, not a header",
+                      "fontFamily": "Inter",
+                      "fontSize": 22,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "nDvte",
+                      "name": "Excerpt",
+                      "fill": "$muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Lessons from a year of retries across Indonesian bank APIs.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "rtIHF",
+                  "name": "Tag",
+                  "fill": "$muted",
+                  "content": "#payments",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Z1CnXm",
+              "name": "Post",
+              "width": "fill_container",
+              "stroke": "$line",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 48,
+              "padding": [
+                28,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "u6nzG",
+                  "name": "Date",
+                  "fill": "$muted",
+                  "textGrowth": "fixed-width",
+                  "width": 120,
+                  "content": "Aug 2026",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "Ba6Hs",
+                  "name": "Body",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "m0Epo",
+                      "name": "Title",
+                      "fill": "$ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Building Kanjinomic: radicals as a data model",
+                      "fontFamily": "Inter",
+                      "fontSize": 22,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "qPnbB",
+                      "name": "Excerpt",
+                      "fill": "$muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "How decomposition graphs made spaced repetition feel less like rote.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "TZmCk",
+                  "name": "Tag",
+                  "fill": "$muted",
+                  "content": "#side project",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "MXcDB",
+              "name": "Post",
+              "width": "fill_container",
+              "stroke": "$line",
+              "strokeWidth": {
+                "top": 1
+              },
+              "gap": 48,
+              "padding": [
+                28,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "v5JsBg",
+                  "name": "Date",
+                  "fill": "$muted",
+                  "textGrowth": "fixed-width",
+                  "width": 120,
+                  "content": "Jun 2026",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "fWE3Z",
+                  "name": "Body",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "eTAcT",
+                      "name": "Title",
+                      "fill": "$ink",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "What a principal engineer actually does all day",
+                      "fontFamily": "Inter",
+                      "fontSize": 22,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NuJnX",
+                      "name": "Excerpt",
+                      "fill": "$muted",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Mostly reading, writing, and deleting code other people were scared to.",
+                      "lineHeight": 1.5,
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "S7j4Os",
+                  "name": "Tag",
+                  "fill": "$muted",
+                  "content": "#career",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "h6Sogw",
+          "name": "Footer",
+          "width": "fill_container",
+          "stroke": "$line",
+          "strokeWidth": {
+            "top": 1
+          },
+          "padding": [
+            40,
+            96
+          ],
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "text",
+              "id": "owEJV",
+              "name": "Copy",
+              "fill": "$muted",
+              "content": "© 2026 Ardin · Jakarta",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "i7DF00",
+              "name": "Social",
+              "fill": "$muted",
+              "content": "GitHub · X · Email",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "ink": {
+      "type": "color",
+      "value": "#14161A"
+    },
+    "muted": {
+      "type": "color",
+      "value": "#5E636B"
+    },
+    "line": {
+      "type": "color",
+      "value": "#E4E4E2"
+    },
+    "bg": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "accent": {
+      "type": "color",
+      "value": "#C8361D"
+    }
+  },
+  "fileToken": "67195a6b-ffac-4fc8-9dde-06672af44e65"
+}

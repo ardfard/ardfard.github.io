@@ -1,11 +1,52 @@
 ---
 title: Hello there!
+bodyClass: is-home
+titleReply: General Kenobi!
 ---
 
-<p class="lead">I am Ardin, an Indonesian programmer. I use this blog to document my musing with tech and to improve my technical writing.</p>
+<p class="lead">I'm Ardin, a principal engineer at <a href="https://doitpay.co">Doitpay</a>, where I build payment infrastructure for Indonesian businesses. Outside work I build small learning tools, and I write here to think through software in public.</p>
 
-<h2 class="section-heading">Recent posts</h2>
+<h2 class="section-heading">Projects</h2>
+
+<div class="project-cards">
+    <a class="project-card" href="https://kanjinomic.com">
+        <span class="project-name">Kanjinomic</span><span class="project-lang">Rust &middot; HTMX</span>
+        <span class="project-desc">Learn Japanese vocabulary in context, with answers graded on meaning rather than exact wording.</span>
+    </a>
+    <a class="project-card" href="https://xn--8pv.ngublag.com">
+        <span class="project-name">文アマ</span><span class="project-lang">Rust &middot; React</span>
+        <span class="project-desc">Japanese grammar spaced repetition with a reading lab, furigana and a built-in dictionary.</span>
+    </a>
+    <a class="project-card" href="https://github.com/ardfard/jyosyu">
+        <span class="project-name">Jyosyu 助手</span><span class="project-lang">Firefox extension</span>
+        <span class="project-desc">Select Japanese text on any page for a word-by-word and kanji-by-kanji breakdown from the AI model you choose.</span>
+    </a>
+    <a class="project-card" href="https://suugaku.ngublag.com">
+        <span class="project-name">Suugaku</span><span class="project-lang">Rust</span>
+        <span class="project-desc">Math olympiad practice for Indonesian elementary school kids, one family account with a profile per child.</span>
+    </a>
+    <a class="project-card" href="https://code.ngublag.com">
+        <span class="project-name">ngoding</span><span class="project-lang">Rust &middot; WASM</span>
+        <span class="project-desc">Coding exercises and a playground that run in a Linux VM inside your browser.</span>
+    </a>
+    <a class="project-card" href="https://github.com/ardfard/tulis">
+        <span class="project-name">Tulis</span><span class="project-lang">Rust &middot; GPUI</span>
+        <span class="project-desc">A desktop writing app that keeps alternate phrasings inline and asks an AI for options, never rewrites.</span>
+    </a>
+    <a class="project-card" href="https://github.com/ardfard/chitan">
+        <span class="project-name">Chitan</span><span class="project-lang">Firefox extension</span>
+        <span class="project-desc">Writing suggestions from the LLM of your choice in any text field, with your API key kept local.</span>
+    </a>
+    <div class="project-card">
+        <span class="project-name">Ogre Engine</span><span class="project-lang">Rust &middot; WASM &middot; in progress</span>
+        <span class="project-desc">A squad tactics game engine for the browser: an overworld to march armies across, with real-time and turn-based battles.</span>
+    </div>
+</div>
+
+<div class="section-head">
+    <h2 class="section-heading">Recent posts</h2>
+    <a class="section-more" href="/posts.html">All posts &rarr;</a>
+</div>
 
 $partial("templates/post-list.html")$
 
-<p class="more-link">…or browse the <a href="/posts.html">full archive</a>.</p>

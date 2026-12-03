@@ -22,6 +22,15 @@
         } catch (e) {}
     }
 
+    // Easter egg: answer the page title's greeting in the console.
+    var greeting = document.querySelector('.page-title[data-reply]');
+    if (greeting && window.console && console.log) {
+        console.log('%c' + greeting.textContent.trim() + '\n%c' +
+                    greeting.getAttribute('data-reply') + ' You are a bold one.',
+                    'font: 600 16px Georgia, serif',
+                    'font: italic 14px Georgia, serif; color: #9c5620');
+    }
+
     var toggle = document.getElementById('themeToggle');
 
     if (toggle) {
