@@ -1079,61 +1079,90 @@ p.more-link {
     gap: 1rem;
 }
 
-/* `.content a.project-card` outranks the generic `.content a` link style. */
+/* Project cards: soft, rounded and picture-free. Each card sets `--dot`
+   (inline style) to its project's colour, used for the dot beside the
+   name and the hover tint. `.content a.project-card` outranks the generic
+   `.content a` link style. */
 .content .project-card {
+    --dot: var(--accent);
     display: flex;
     flex-direction: column;
-    overflow: hidden;
+    gap: 0.55rem;
+    padding: 1.2rem 1.35rem 1.25rem;
     color: var(--text);
     text-decoration: none;
     background: var(--bg-surface);
     border: 1px solid var(--rule);
-    border-radius: var(--radius);
-    transition: border-color 0.15s ease;
+    border-radius: 1.1rem;
+    box-shadow: 0 1px 2px rgb(60 45 25 / 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease,
+                border-color 0.2s ease, background-color 0.2s ease;
 }
 
 .content a.project-card:hover,
 .content a.project-card:focus-visible {
     color: var(--text);
-    border-color: var(--accent);
+    transform: translateY(-2px);
+    border-color: color-mix(in srgb, var(--dot) 45%, var(--rule));
+    background: color-mix(in srgb, var(--dot) 4%, var(--bg-surface));
+    box-shadow: 0 12px 28px -14px color-mix(in srgb, var(--dot) 45%, transparent);
 }
 
-.content a.project-card:hover .project-name,
-.content a.project-card:focus-visible .project-name {
-    color: var(--accent);
+.content a.project-card:focus-visible {
+    outline: 2px solid var(--dot);
+    outline-offset: 3px;
 }
 
-.project-thumb {
-    display: block;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 16 / 10;
-    object-fit: cover;
-    object-position: top center;
-    background: var(--bg-subtle);
-    border-bottom: 1px solid var(--rule);
-    transition: transform 0.35s ease;
-}
-
-.content a.project-card:hover .project-thumb,
-.content a.project-card:focus-visible .project-thumb {
-    transform: scale(1.025);
-}
-
-.project-body {
-    display: block;
-    position: relative;   /* keeps the text above the zoomed thumbnail */
-    background: var(--bg-surface);
-    padding: 0.9rem 1.15rem 1.1rem;
+.project-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
 }
 
 .project-card .project-name {
-    transition: color 0.15s ease;
+    font-size: 1.05em;
+}
+
+.project-card .project-name::before {
+    content: "";
+    display: inline-block;
+    width: 0.5em;
+    height: 0.5em;
+    margin-right: 0.6em;
+    border-radius: 50%;
+    vertical-align: 0.12em;
+    background: var(--dot);
+    box-shadow: 0 0 0 0.22em color-mix(in srgb, var(--dot) 18%, transparent);
+}
+
+.project-arrow {
+    font-family: var(--font-ui);
+    font-size: 0.9rem;
+    color: var(--text-faint);
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.content a.project-card:hover .project-arrow,
+.content a.project-card:focus-visible .project-arrow {
+    color: var(--dot);
+    transform: translate(2px, -2px);
 }
 
 .project-card .project-desc {
-    margin-top: 0.35em;
+    flex: 1;
+    margin: 0;
+    font-size: 0.875rem;
     line-height: 1.55;
+}
+
+.project-card .project-lang {
+    align-self: flex-start;
+    margin: 0.2rem 0 0;
+    padding: 0.25em 0.75em;
+    font-size: 0.66rem;
+    border-radius: 999px;
+    background: var(--bg-subtle);
 }
 
 @media (max-width: 40em) {
