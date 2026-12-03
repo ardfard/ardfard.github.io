@@ -1081,8 +1081,9 @@ p.more-link {
 
 /* `.content a.project-card` outranks the generic `.content a` link style. */
 .content .project-card {
-    display: block;
-    padding: 1rem 1.15rem 1.1rem;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
     color: var(--text);
     text-decoration: none;
     background: var(--bg-surface);
@@ -1100,6 +1101,30 @@ p.more-link {
 .content a.project-card:hover .project-name,
 .content a.project-card:focus-visible .project-name {
     color: var(--accent);
+}
+
+.project-thumb {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top center;
+    background: var(--bg-subtle);
+    border-bottom: 1px solid var(--rule);
+    transition: transform 0.35s ease;
+}
+
+.content a.project-card:hover .project-thumb,
+.content a.project-card:focus-visible .project-thumb {
+    transform: scale(1.025);
+}
+
+.project-body {
+    display: block;
+    position: relative;   /* keeps the text above the zoomed thumbnail */
+    background: var(--bg-surface);
+    padding: 0.9rem 1.15rem 1.1rem;
 }
 
 .project-card .project-name {
